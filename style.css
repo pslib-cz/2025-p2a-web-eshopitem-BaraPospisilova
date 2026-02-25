@@ -1,0 +1,259 @@
+:root {
+    --gray: #c5c3c3;
+    --lightgray: #808080;
+    --button: #cbcbcb;
+    --nadpis: #00275a;
+    --top1:  #0094e7;
+    --úrok: rgb(220, 220, 29);
+}
+.roboto {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+body {
+  font-family: "Roboto", sans-serif;
+  padding-top: 7em;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-template-rows: repeat(6, auto);
+    gap: 0.25em;
+    max-width: 80%;
+}
+
+.card-body {
+    display: contents;
+}
+
+.card-img-top{
+    max-width: 100%; 
+    height: auto;
+    grid-row: 1;
+}
+
+.card {
+    padding: 1em;
+    border-left: 1px solid var(--gray);
+    display: grid;
+    grid-template-columns: subgrid;
+    grid-template-rows: subgrid; 
+    grid-row: span 6;
+    gap: 0.5rem;
+    max-width: 250px;
+    position: relative;
+    position: relative;
+}
+
+.card-footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1em;
+    grid-row: 5;
+}
+
+.card-cena{
+font-size: 1.5rem;
+font-family: "Roboto", sans-serif;
+color: rgb(171, 40, 40);
+font-weight: 500;
+}
+
+.card-button {
+    background-color: var(--button);
+    padding: 0.5em;
+    text-decoration: none;
+    color: black;
+    border-radius: 4px;
+}
+
+.card-button:hover{
+    background-color: var(--lightgray);
+}
+
+.card-nadpis{
+    text-decoration: none;
+    color: var(--nadpis);
+    font-weight: 600;
+    grid-row: 3;
+}
+
+.card-nadpis:hover{
+text-decoration: underline;
+}
+
+.card-text{
+    font-weight: 300;
+    color: var(--lightgray);
+    grid-row: 4;
+    font-size: smaller;
+}
+.card-ikony{
+    grid-row: 2;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.card.card1::before{
+content: "TOP 1";
+background-color:  #0094e7;
+color: rgb(255, 255, 255);
+border-radius: 1em;
+position: absolute;
+padding: 0.5em;
+}
+
+.card.card2::before{
+content: "TOP 2";
+background-color:  #0094e7;
+color: rgb(255, 255, 255);
+border-radius: 1em;
+position: absolute;
+padding: 0.5em;
+}
+
+.card.card3::before{
+content: "TOP 3";
+background-color:  #0094e7;
+color: rgb(255, 255, 255);
+border-radius: 1em;
+position: absolute;
+padding: 0.5em;
+}
+
+.card.card4::before{
+content: "TOP 4";
+background-color:  #0094e7;
+color: rgb(255, 255, 255);
+border-radius: 1em;
+position: absolute;
+padding: 0.5em;
+}
+
+.card.úrok::after {
+content: "Úrok\A  𝟒.𝟗%\A p.a.";
+font-size: small;
+background-color: var(--úrok);
+border-radius: 50%;
+aspect-ratio: 1/1;
+position: absolute;
+padding: 0.25em;
+top: 40px;
+left: 10px;
+white-space: pre;
+text-align: center;
+width: 45px;
+transform: rotate(-15deg);
+
+}
+
+.icon-heart{
+color: var(--lightgray);
+}
+
+.icon-heart:hover{
+color: red;
+}
+
+.icon-star-full{
+    color: rgb(255, 208, 0);
+}
+
+.icon-stats-bars{
+    color: var(--lightgray);
+}
+
+.icon-stats-bars:hover{
+    color: var(--top1);
+}
+
+.icon-display{
+    color: var(--lightgray);
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+border-bottom: 2px solid rgba(128, 128, 128, 0.4);
+padding-bottom: 1em;
+margin-bottom: 0.5em;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 9999;
+}
+
+.logo{
+    width: auto;
+    height: 4em;
+    margin-top: 1em;
+    margin-left: 1em;
+}
+
+.menu {
+  display: flex;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.item {
+  margin: 0 15px;
+}
+
+.item a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.item a:hover {
+  color: #2258c3;
+}
+
+.search{
+    display: flex; align-items: center; gap: 0.5rem; width: 40%; 
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    background: #f5f5f5;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    width: 40%;
+}
+
+.search input {
+    flex-grow: 1;
+    padding: 0.45rem 0.6rem;
+    border: 1px solid #ccc;
+    border-radius: 4px 0 0 4px;
+    font-size: 1rem;
+}
+
+.search button {
+    padding: 0.45rem 0.9rem;
+    border: none;
+    background: #0094e7;
+    color: white;
+    border-radius: 4px ;
+    cursor: pointer;
+}
+
+.search button:hover {
+    background: #007ac0;
+}
