@@ -30,18 +30,20 @@ body {
 .card-body {
     display: contents;
 }
-
+.card-header {
+    grid-row: 1;
+    grid-column: span 2;
+}
 .card-img-top{
     max-width: 100%; 
     height: auto;
-    grid-row: 1;
 }
 
 .card {
     padding: 1em;
     border-left: 1px solid var(--gray);
     display: grid;
-    grid-template-columns: subgrid;
+    grid-template-columns: 1fr 1fr;
     grid-template-rows: subgrid; 
     grid-row: span 6;
     gap: 0.5rem;
@@ -55,7 +57,7 @@ body {
     justify-content: space-between;
     align-items: center;
     margin-top: 1em;
-    grid-row: 5;
+    display: contents;
 }
 
 .card-cena{
@@ -63,6 +65,9 @@ font-size: 1.5rem;
 font-family: "Roboto", sans-serif;
 color: rgb(171, 40, 40);
 font-weight: 500;
+grid-row: 5;
+grid-column: 1;
+margin: 0;
 }
 
 .card-button {
@@ -71,6 +76,10 @@ font-weight: 500;
     text-decoration: none;
     color: black;
     border-radius: 4px;
+    grid-row: 5;
+grid-column: 2;
+width: fit-content;
+height: fit-content;
 }
 
 .card-button:hover{
@@ -82,6 +91,7 @@ font-weight: 500;
     color: var(--nadpis);
     font-weight: 600;
     grid-row: 3;
+    grid-column: span 2;
 }
 
 .card-nadpis:hover{
@@ -93,48 +103,15 @@ text-decoration: underline;
     color: var(--lightgray);
     grid-row: 4;
     font-size: smaller;
+    grid-column: span 2;
 }
 .card-ikony{
     grid-row: 2;
     display: flex;
     align-items: center;
+    justify-content: space-between;
     gap: 0.5rem;
-}
-
-.card.card1::before{
-content: "TOP 1";
-background-color:  #0094e7;
-color: rgb(255, 255, 255);
-border-radius: 1em;
-position: absolute;
-padding: 0.5em;
-}
-
-.card.card2::before{
-content: "TOP 2";
-background-color:  #0094e7;
-color: rgb(255, 255, 255);
-border-radius: 1em;
-position: absolute;
-padding: 0.5em;
-}
-
-.card.card3::before{
-content: "TOP 3";
-background-color:  #0094e7;
-color: rgb(255, 255, 255);
-border-radius: 1em;
-position: absolute;
-padding: 0.5em;
-}
-
-.card.card4::before{
-content: "TOP 4";
-background-color:  #0094e7;
-color: rgb(255, 255, 255);
-border-radius: 1em;
-position: absolute;
-padding: 0.5em;
+    grid-column: span 2;
 }
 
 .card.úrok::after {
@@ -257,3 +234,42 @@ margin-bottom: 0.5em;
 .search button:hover {
     background: #007ac0;
 }
+
+/*
+.card.card1::before{
+content: "TOP 1";
+background-color:  #0094e7;
+color: rgb(255, 255, 255);
+border-radius: 1em;
+position: absolute;
+padding: 0.5em;
+}
+
+.card.card2::before{
+content: "TOP 2";
+background-color:  #0094e7;
+color: rgb(255, 255, 255);
+border-radius: 1em;
+position: absolute;
+padding: 0.5em;
+}
+
+.card.card3::before{
+content: "TOP 3";
+background-color:  #0094e7;
+color: rgb(255, 255, 255);
+border-radius: 1em;
+position: absolute;
+padding: 0.5em;
+}
+
+.card.card4::before{
+content: "TOP 4";
+background-color:  #0094e7;
+color: rgb(255, 255, 255);
+border-radius: 1em;
+position: absolute;
+padding: 0.5em;
+}
+
+*/
