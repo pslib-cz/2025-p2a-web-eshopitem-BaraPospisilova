@@ -3,20 +3,34 @@
     --lightgray: #808080;
     --button: #cbcbcb;
     --nadpis: #00275a;
-    --top1:  #0094e7;
+    --top1: #0094e7;
     --úrok: rgb(220, 220, 29);
 }
+
 .roboto {
-  font-family: "Roboto", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: 200;
-  font-style: normal;
-  font-variation-settings:
-    "wdth" 100;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
 }
+
 body {
-  font-family: "Roboto", sans-serif;
-  padding-top: 7em;
+    font-family: "Roboto", sans-serif;
+    padding-top: 7em;
+}
+main{
+    background:
+        url(images/output-onlinepngtools-transparet.png),
+        linear-gradient(to top, #00299c, #ffffff);
+    background-repeat: no-repeat;
+    background-position: right center;
+    background-size: contain, cover;
+    width: auto;
+    height: 100%;
+    display: flex;
+    justify-content: center;
 }
 
 .cards {
@@ -25,17 +39,21 @@ body {
     grid-template-rows: repeat(6, auto);
     gap: 0.25em;
     max-width: 80%;
+    background-color: white;
 }
 
 .card-body {
     display: contents;
 }
+
 .card-header {
     grid-row: 1;
     grid-column: span 2;
 }
-.card-img-top{
-    max-width: 100%; 
+
+.card-img-top {
+    margin-top: 2em;
+    max-width: 100%;
     height: auto;
 }
 
@@ -44,15 +62,16 @@ body {
     border-left: 1px solid var(--gray);
     display: grid;
     grid-template-columns: 1fr 1fr;
-    grid-template-rows: subgrid; 
+    grid-template-rows: subgrid;
     grid-row: span 6;
     gap: 0.5rem;
     max-width: 250px;
     position: relative;
     position: relative;
+    border-bottom: 1px solid var(--gray);
 }
 
-.card-footer{
+.card-footer {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -60,14 +79,14 @@ body {
     display: contents;
 }
 
-.card-cena{
-font-size: 1.5rem;
-font-family: "Roboto", sans-serif;
-color: rgb(171, 40, 40);
-font-weight: 500;
-grid-row: 5;
-grid-column: 1;
-margin: 0;
+.card-cena {
+    font-size: 1.5rem;
+    font-family: "Roboto", sans-serif;
+    color: rgb(171, 40, 40);
+    font-weight: 500;
+    grid-row: 5;
+    grid-column: 1;
+    margin: 0;
 }
 
 .card-button {
@@ -77,16 +96,16 @@ margin: 0;
     color: black;
     border-radius: 4px;
     grid-row: 5;
-grid-column: 2;
-width: fit-content;
-height: fit-content;
+    grid-column: 2;
+    width: fit-content;
+    height: fit-content;
 }
 
-.card-button:hover{
+.card-button:hover {
     background-color: var(--lightgray);
 }
 
-.card-nadpis{
+.card-nadpis {
     text-decoration: none;
     color: var(--nadpis);
     font-weight: 600;
@@ -94,82 +113,71 @@ height: fit-content;
     grid-column: span 2;
 }
 
-.card-nadpis:hover{
-text-decoration: underline;
+.card-nadpis:hover {
+    text-decoration: underline;
 }
 
-.card-text{
+.card-text {
     font-weight: 300;
     color: var(--lightgray);
     grid-row: 4;
     font-size: smaller;
     grid-column: span 2;
 }
-.card-ikony{
+
+.card-ikony {
     grid-row: 2;
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 0.5rem;
     grid-column: span 2;
+    flex-wrap: wrap;
+}
+.ikony{
+    display: flex;
+column-gap: 7px;
 }
 
-.card.úrok::after {
-content: "Úrok\A  𝟒.𝟗%\A p.a.";
-font-size: small;
-background-color: var(--úrok);
-border-radius: 50%;
-aspect-ratio: 1/1;
-position: absolute;
-padding: 0.25em;
-top: 40px;
-left: 10px;
-white-space: pre;
-text-align: center;
-width: 45px;
-transform: rotate(-15deg);
-
+.icon-heart {
+    color: var(--lightgray);
 }
 
-.icon-heart{
-color: var(--lightgray);
+.icon-heart:hover {
+    color: red;
 }
 
-.icon-heart:hover{
-color: red;
-}
-
-.icon-star-full{
+.icon-star-full {
     color: rgb(255, 208, 0);
 }
 
-.icon-stats-bars{
+.icon-stats-bars {
     color: var(--lightgray);
 }
 
-.icon-stats-bars:hover{
+.icon-stats-bars:hover {
     color: var(--top1);
 }
 
-.icon-display{
+.icon-display {
     color: var(--lightgray);
 }
 
-.navbar{
+.navbar {
     display: flex;
     justify-content: space-between;
     align-items: center;
-border-bottom: 2px solid rgba(128, 128, 128, 0.4);
-padding-bottom: 1em;
-margin-bottom: 0.5em;
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  z-index: 9999;
+    border-bottom: 2px solid rgba(128, 128, 128, 0.4);
+    padding-bottom: 1em;
+    margin-bottom: 0.5em;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 9999;
 }
 
-.logo{
+.logo {
     width: auto;
     height: 4em;
     margin-top: 1em;
@@ -177,29 +185,33 @@ margin-bottom: 0.5em;
 }
 
 .menu {
-  display: flex;
-  list-style-type: none;
-  margin: 0;
-  padding: 0;
+    display: flex;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
 }
 
 .item {
-  margin: 0 15px;
+    margin: 0 15px;
 }
 
 .item a {
-  text-decoration: none;
-  color: #333;
-  font-weight: bold;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
 }
 
 .item a:hover {
-  color: #2258c3;
+    color: #2258c3;
 }
 
-.search{
-    display: flex; align-items: center; gap: 0.5rem; width: 40%; 
+.search {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    width: 40%;
 }
+
 .navbar {
     display: flex;
     justify-content: space-between;
@@ -227,12 +239,36 @@ margin-bottom: 0.5em;
     border: none;
     background: #0094e7;
     color: white;
-    border-radius: 4px ;
+    border-radius: 4px;
     cursor: pointer;
 }
 
 .search button:hover {
     background: #007ac0;
+}
+
+.Top {
+    background-color: #0094e7;
+    color: rgb(255, 255, 255);
+    border-radius: 1em;
+    position: absolute;
+    margin: 0;
+    padding: 0.5em;
+}
+
+.urok {
+    font-size: small;
+    background-color: var(--úrok);
+    border-radius: 50%;
+    aspect-ratio: 1/1;
+    position: absolute;
+    padding: 0.25em;
+    top: 40px;
+    left: 10px;
+    white-space: pre;
+    text-align: center;
+    width: 45px;
+    transform: rotate(-15deg);
 }
 
 /*
@@ -270,6 +306,26 @@ color: rgb(255, 255, 255);
 border-radius: 1em;
 position: absolute;
 padding: 0.5em;
+}
+
+
+
+
+.card.úrok::after {
+content: "Úrok\A  𝟒.𝟗%\A p.a.";
+font-size: small;
+background-color: var(--úrok);
+border-radius: 50%;
+aspect-ratio: 1/1;
+position: absolute;
+padding: 0.25em;
+top: 40px;
+left: 10px;
+white-space: pre;
+text-align: center;
+width: 45px;
+transform: rotate(-15deg);
+
 }
 
 */
